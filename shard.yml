@@ -1,0 +1,10 @@
+name: ara3337
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Circles Visual Builder — builds circles visually: perimeter, area, copies and diagonal at any scale (ARA 3337, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3337:
+    main: src/main.cr
